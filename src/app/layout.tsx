@@ -14,12 +14,32 @@ const body = Figtree({
   weight: ["400", "500", "600", "700"],
 });
 
+const miniAppEmbed = {
+  version: "1",
+  imageUrl: "https://farcaster-six.vercel.app/embed.png",
+  button: {
+    title: "Play Pulse",
+    action: {
+      type: "launch_miniapp",
+      url: "https://farcaster-six.vercel.app",
+      name: "Pulse",
+      splashImageUrl: "https://farcaster-six.vercel.app/splash.png",
+      splashBackgroundColor: "#0c1210",
+    },
+  },
+};
+
 export const metadata: Metadata = {
   title: "Pulse",
   description: "Tap the sweet spot. A simple reaction game for Farcaster.",
   openGraph: {
     title: "Pulse",
     description: "Tap the sweet spot. How long can you last?",
+    images: ["https://farcaster-six.vercel.app/og.png"],
+  },
+  other: {
+    "fc:miniapp": JSON.stringify(miniAppEmbed),
+    "fc:frame": JSON.stringify(miniAppEmbed),
   },
 };
 
