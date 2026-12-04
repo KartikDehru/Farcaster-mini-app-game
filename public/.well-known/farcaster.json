@@ -1,0 +1,20 @@
+{
+  "miniapp": {
+    "version": "1",
+    "name": "Pulse",
+    "subtitle": "Tap the sweet spot",
+    "description": "A fast reaction game. Hit the lime arc, build a streak, share your score on Farcaster.",
+    "tagline": "Tap the sweet spot",
+    "homeUrl": "https://YOUR_DOMAIN",
+    "iconUrl": "https://YOUR_DOMAIN/icon.png",
+    "splashImageUrl": "https://YOUR_DOMAIN/splash.png",
+    "splashBackgroundColor": "#0c1210",
+    "heroImageUrl": "https://YOUR_DOMAIN/og.png",
+    "ogTitle": "Pulse",
+    "ogDescription": "Tap the sweet spot. How long can you last?",
+    "ogImageUrl": "https://YOUR_DOMAIN/og.png",
+    "primaryCategory": "games",
+    "tags": ["game", "reaction", "arcade", "pulse"],
+    "supportsFullScreen": true
+  }
+}
